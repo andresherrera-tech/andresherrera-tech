@@ -55,7 +55,7 @@ These are the technologies and tools I use across security operations, defensive
 
 - **B.Sc. in Cyber Defense (Licenciatura en Ciberdefensa)** *(In progress)* — FADENA / Universidad de la Defensa Nacional (UNDEF).
 - **Governance, Risk, Compliance, and Data Privacy** — IBM SkillsBuild.
-- **SOC - Security Operations Center** — Capacitar / Accenture.
+- **SOC - Security Operations Center** —/ Accenture.
 - **Cybersecurity Defense Analyst Path** *(In progress)* — Cisco Networking Academy.
 
 ---
