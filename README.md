@@ -60,15 +60,14 @@ These are the technologies and tools I use across security operations, defensive
 
 ---
 
----
 
 <div align="center">
 
 ## Find me online
 
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andresherrera-tech)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/[TU-PERFIL])
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[tu-correo@ejemplo.com])
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-herrera-857977238/)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andresherrera724@gmail.com)
 
 <sub>Buenos Aires, Argentina · UTC-3</sub>
 
