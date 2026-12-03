@@ -49,9 +49,6 @@ These are the technologies and tools I use across security operations, defensive
 ## Featured projects
 
 - **[ai-soc-assistant-fastapi](https://github.com/andresherrera-tech/ai-soc-assistant-fastapi)** — Local REST API built with Python and FastAPI to assist SOC analysts with initial alert triage, log enrichment, and automated reporting.
-- **[sec-audit-tools](https://github.com/andresherrera-tech/sec-audit-tools)** — Collection of defensive reconnaissance and auditing scripts for inspecting DNS records, DNSSEC validation, and DMARC policies.
-- **[soc-detection-labs](https://github.com/andresherrera-tech/soc-detection-labs)** — Technical write-ups of simulated incident investigations, Splunk (SPL) detection rules, and remediation playbooks.
-
 ---
 
 ## Education & credentials
