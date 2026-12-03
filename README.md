@@ -38,7 +38,4 @@ Estudiante de **Licenciatura en Ciberdefensa** en la Facultad de la Defensa Naci
 
 ---
 
-### Contacto
-
-- **LinkedIn:** [linkedin.com/in/[TU-PERFIL]](https://www.linkedin.com/in/[TU-PERFIL])
-- **Email:** [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
+)
