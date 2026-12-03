@@ -21,8 +21,6 @@ I care about work that leaves reviewable evidence: functional code, reproducible
 * **Network & Domain Security:** Auditing DNS, DNSSEC, and DMARC configurations alongside external attack surface hygiene.
 * **GRC & Data Privacy:** Translating cyber risk management frameworks, security controls, and data protection guidelines into verifiable practices.
 
-**Current focus:** SOC L1 detection workflows, SIEM correlation rules, FastAPI security automation, and operational technology (OT/ICS) security fundamentals.
----
 
 ## Technical toolkit
 
