@@ -1,16 +1,27 @@
+<div align="center">
+
 # Andrés Herrera
 
-Cyber Defense undergraduate at **FADENA - Universidad de la Defensa Nacional (UNDEF)**, focused on **Security Operations (SOC / Blue Team)**, **Defensive Automation**, and **Governance, Risk & Compliance (GRC)**.
+**Blue Team & SOC L1 · Defensive Automation · GRC · Python & FastAPI**
+
+Building defensive security tools, automating alert triage, and documenting hands-on Blue Team labs.
+
+</div>
 
 ---
 
+I am a Cybersecurity Analyst focused on **Security Operations (SOC / Blue Team)**, **Defensive Automation**, and **Governance, Risk & Compliance (GRC)** based in Buenos Aires, Argentina. I work on threat detection, SIEM log correlation, and network/domain security, with a strong focus on building practical Python tooling to speed up incident response.
+
+I care about work that leaves reviewable evidence: functional code, reproducible detection labs, technical documentation, and security audits. Alongside my hands-on projects, I am pursuing a **B.S. in Cyber Defense at FADENA (UNDEF)**.
+
 ## Current focus
 
-- **Threat Analysis & Alert Triage:** Investigating security alerts, correlating SIEM events, and analyzing system and network logs.
-- **Defensive Automation:** Building Python and FastAPI tools to streamline alert enrichment, incident response workflows, and technical audits.
-- **Network & Domain Security:** Evaluating DNS, DNSSEC, and DMARC configurations alongside external attack surface hygiene.
-- **GRC & Data Privacy:** Applying cyber risk management frameworks, security controls, and data protection standards.
+* **Threat Analysis & Alert Triage:** Investigating security alerts, correlating SIEM events (Splunk), and analyzing Windows/Linux system and network logs.
+* **Defensive Automation:** Building Python and FastAPI tools (`ai-soc-assistant-fastapi`) to automate IOC enrichment, alert triage workflows, and technical audits.
+* **Network & Domain Security:** Auditing DNS, DNSSEC, and DMARC configurations alongside external attack surface hygiene.
+* **GRC & Data Privacy:** Translating cyber risk management frameworks, security controls, and data protection guidelines into verifiable practices.
 
+**Current focus:** SOC L1 detection workflows, SIEM correlation rules, FastAPI security automation, and operational technology (OT/ICS) security fundamentals.
 ---
 
 ## Technical toolkit
