@@ -65,5 +65,3 @@ These are the technologies and tools I use across security operations, defensive
 
 ## Contact
 
-- **LinkedIn:** [linkedin.com/in/[YOUR-HANDLE]](https://www.linkedin.com/in/[YOUR-HANDLE])
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
