@@ -1,41 +1,44 @@
 # Andrés Herrera
 
-Estudiante de **Licenciatura en Ciberdefensa** en la Facultad de la Defensa Nacional (FADENA - UNDEF), orientando mi perfil hacia **Operaciones de Seguridad (SOC / Blue Team)**, **Automatización defensiva** y **Gobierno, Riesgo y Cumplimiento (GRC)**.
+Cyber Defense undergraduate at **FADENA - Universidad de la Defensa Nacional (UNDEF)**, focused on **Security Operations (SOC / Blue Team)**, **Defensive Automation**, and **Governance, Risk & Compliance (GRC)**.
 
 ---
 
-### Enfoque actual
+## Current focus
 
-- **Triage y Análisis de Amenazas:** Investigación de alertas, correlación de eventos y análisis de logs en entornos SIEM.
-- **Automatización en Seguridad:** Desarrollo de herramientas y APIs en Python/FastAPI para asistir en la respuesta a incidentes y auditoría técnica.
-- **Seguridad en Redes y Dominios:** Evaluación de configuraciones DNS, DNSSEC, DMARC y superficie de exposición.
-- **GRC y Cumplimiento:** Gestión de riesgos cibernéticos, privacidad de datos y estándares de seguridad operativa.
-
----
-
-### Stack Técnico
-
-- **Seguridad & Monitoreo:** Splunk (SPL), análisis de logs, triage de alertas, LetsDefend.
-- **Desarrollo & Scripting:** Python, FastAPI, Bash, PowerShell, SQL, Git.
-- **Sistemas & Redes:** Linux, Windows (hardening y administración), TCP/IP, auditoría DNS/DMARC.
+- **Threat Analysis & Alert Triage:** Investigating security alerts, correlating SIEM events, and analyzing system and network logs.
+- **Defensive Automation:** Building Python and FastAPI tools to streamline alert enrichment, incident response workflows, and technical audits.
+- **Network & Domain Security:** Evaluating DNS, DNSSEC, and DMARC configurations alongside external attack surface hygiene.
+- **GRC & Data Privacy:** Applying cyber risk management frameworks, security controls, and data protection standards.
 
 ---
 
-### Proyectos Destacados
+## Technical toolkit
 
-- **[ai-soc-assistant-fastapi](https://github.com/[TU-USUARIO]/ai-soc-assistant-fastapi)** — API local desarrollada en Python y FastAPI para automatizar el análisis inicial y enriquecimiento de alertas de seguridad.
-- **[sec-audit-tools](https://github.com/[TU-USUARIO]/sec-audit-tools)** — Colección de scripts para reconocimiento defensivo y auditoría de registros DNS, DNSSEC y políticas DMARC.
-- **[soc-detection-labs](https://github.com/[TU-USUARIO]/soc-detection-labs)** — Documentación técnica de investigaciones de incidentes simulados, reglas de detección y playbooks de remediación.
+These are the technologies and tools I use across security operations, defensive automation, log analysis, and network auditing.
 
----
+**Security & SIEM**
 
-### Formación y Credenciales
+![Splunk](https://img.shields.io/badge/SPLUNK-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Log Analysis](https://img.shields.io/badge/LOG_ANALYSIS-1E293B?style=for-the-badge&logo=elasticstack&logoColor=white)
+![Alert Triage](https://img.shields.io/badge/ALERT_TRIAGE-B91C1C?style=for-the-badge&logo=securityscorecard&logoColor=white)
+![LetsDefend](https://img.shields.io/badge/LETSDEFEND-0F172A?style=for-the-badge&logo=hackthebox&logoColor=22C55E)
+![GRC & Privacy](https://img.shields.io/badge/GRC_%26_DATA_PRIVACY-4F46E5?style=for-the-badge&logo=ibm&logoColor=white)
 
-- **Licenciatura en Ciberdefensa** *(en curso)* — FADENA / Universidad de la Defensa Nacional (UNDEF).
-- **Governance, Risk, Compliance, and Data Privacy** — IBM SkillsBuild.
-- **SOC - Centro de Operaciones de Seguridad** — Capacitar / Accenture.
-- **Cybersecurity Defense Analyst Path** *(en curso)* — Cisco Networking Academy.
+**Backend & Automation**
 
----
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIS-0284C7?style=for-the-badge&logo=fastapi&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OPENAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-)
+**Systems, Networking & Tools**
+
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/WINDOWS-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Bash](https://img.shields.io/badge/BASH-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/POWERSHELL-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![DNS & DMARC](https://img.shields.io/badge/DNS_%2F_DNSSEC_%2F_DMARC-1D4ED8?style=for-the-badge&logo=cloudflare&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge&logo=cisco&logoColor=white)
+![Git](
