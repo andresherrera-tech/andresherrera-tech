@@ -41,4 +41,29 @@ These are the technologies and tools I use across security operations, defensive
 ![PowerShell](https://img.shields.io/badge/POWERSHELL-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![DNS & DMARC](https://img.shields.io/badge/DNS_%2F_DNSSEC_%2F_DMARC-1D4ED8?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge&logo=cisco&logoColor=white)
-![Git](
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## Featured projects
+
+- **[ai-soc-assistant-fastapi](https://github.com/andresherrera-tech/ai-soc-assistant-fastapi)** — Local REST API built with Python and FastAPI to assist SOC analysts with initial alert triage, log enrichment, and automated reporting.
+- **[sec-audit-tools](https://github.com/andresherrera-tech/sec-audit-tools)** — Collection of defensive reconnaissance and auditing scripts for inspecting DNS records, DNSSEC validation, and DMARC policies.
+- **[soc-detection-labs](https://github.com/andresherrera-tech/soc-detection-labs)** — Technical write-ups of simulated incident investigations, Splunk (SPL) detection rules, and remediation playbooks.
+
+---
+
+## Education & credentials
+
+- **B.Sc. in Cyber Defense (Licenciatura en Ciberdefensa)** *(In progress)* — FADENA / Universidad de la Defensa Nacional (UNDEF).
+- **Governance, Risk, Compliance, and Data Privacy** — IBM SkillsBuild.
+- **SOC - Security Operations Center** — Capacitar / Accenture.
+- **Cybersecurity Defense Analyst Path** *(In progress)* — Cisco Networking Academy.
+
+---
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/[YOUR-HANDLE]](https://www.linkedin.com/in/[YOUR-HANDLE])
+- **Email:** [your-email@example.com](mailto:your-email@example.com)
