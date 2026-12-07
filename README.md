@@ -57,6 +57,7 @@ These are the technologies and tools I use across security operations, defensive
 
 ## Featured projects
 
+- **[linux-hardening-audit](https://github.com/andresherrera-tech/linux-hardening-audit)** — Auditoría de hardening y remediación reversible sobre Ubuntu 24.04 en un laboratorio WSL2 descartable. 38 controles en 6 familias, auditor de solo lectura (`audit.sh`), corrector con backup y rollback (`hardening.sh`) y evidencia antes/después: **57% → 86%**.
 - **[ai-soc-assistant-fastapi](https://github.com/andresherrera-tech/ai-soc-assistant-fastapi)** — Local REST API built with Python and FastAPI to assist SOC analysts with initial alert triage, log enrichment, and automated reporting.
 ---
 
